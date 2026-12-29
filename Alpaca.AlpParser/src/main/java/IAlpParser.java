@@ -1,3 +1,5 @@
+import java.nio.file.Path;
+
 public interface IAlpParser {
-    String sayHello();
+    AlpacaModel parse(Path path);
 }

@@ -15,4 +15,11 @@
     <packaging>jar</packaging>
 
     <name>Alpaca AlpParser</name>
+
+    <dependencies>
+        <dependency>
+            <groupId>Alpaca</groupId>
+            <artifactId>Alpaca.Model</artifactId>
+        </dependency>
+    </dependencies>
 </project>

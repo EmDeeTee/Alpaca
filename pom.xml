@@ -12,6 +12,7 @@
     <name>Alpaca</name>
 
     <modules>
+        <module>Alpaca.Model</module>
         <module>Alpaca.AlpParser</module>
         <module>Alpaca.Cli</module>
     </modules>
@@ -25,6 +26,11 @@
 
     <dependencyManagement>
         <dependencies>
+            <dependency>
+                <groupId>Alpaca</groupId>
+                <artifactId>Alpaca.Model</artifactId>
+                <version>${project.version}</version>
+            </dependency>
             <dependency>
                 <groupId>Alpaca</groupId>
                 <artifactId>Alpaca.AlpParser</artifactId>
