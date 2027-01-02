@@ -6,10 +6,14 @@ import Alpaca.Model.AlpFile;
 import Alpaca.Model.AlpacaModel;
 
 import java.io.IOException;
+import java.nio.file.Path;
 
 public final class Cli {
     public static void main(String[] args) throws IOException {
-        AlpFile[] alpFiles = new ModelDefinitionFinder().getAll();
+        Path alpacaHome = AlpacaHome.getHomePath();
+        System.out.printf("ALPACA_HOME: %s%n", alpacaHome);
+
+        AlpFile[] alpFiles = new ModelDefinitionFinder(alpacaHome).getAll();
         if (alpFiles.length == 0) {
             System.err.println("No .alp model files found.");
             System.exit(1);
