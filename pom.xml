@@ -13,7 +13,7 @@
 
     <modules>
         <module>Alpaca.Model</module>
-        <module>Alpaca.AlpParser</module>
+        <module>Alpaca.Dsl</module>
         <module>Alpaca.Cli</module>
     </modules>
 
@@ -33,7 +33,7 @@
             </dependency>
             <dependency>
                 <groupId>Alpaca</groupId>
-                <artifactId>Alpaca.AlpParser</artifactId>
+                <artifactId>Alpaca.Dsl</artifactId>
                 <version>${project.version}</version>
             </dependency>
         </dependencies>

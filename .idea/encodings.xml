@@ -5,6 +5,8 @@
     <file url="file://$PROJECT_DIR$/Alpaca.AlpParser/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/Alpaca.Cli/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/Alpaca.Cli/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Alpaca.Dsl/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Alpaca.Dsl/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/Alpaca.Model/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/Alpaca.Model/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />

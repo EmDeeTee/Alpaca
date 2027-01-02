@@ -23,7 +23,7 @@
         </dependency>
         <dependency>
             <groupId>Alpaca</groupId>
-            <artifactId>Alpaca.AlpParser</artifactId>
+            <artifactId>Alpaca.Dsl</artifactId>
         </dependency>
     </dependencies>
 </project>

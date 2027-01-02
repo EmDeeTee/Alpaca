@@ -1,3 +1,5 @@
+package Alpaca.Model;
+
 import java.util.Map;
 
 public record AlpacaModel(Map<String, String> properties, AlpFile alpFile) {

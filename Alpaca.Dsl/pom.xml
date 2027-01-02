@@ -11,10 +11,10 @@
         <relativePath>../pom.xml</relativePath>
     </parent>
 
-    <artifactId>Alpaca.AlpParser</artifactId>
+    <artifactId>Alpaca.Dsl</artifactId>
     <packaging>jar</packaging>
 
-    <name>Alpaca AlpParser</name>
+    <name>Alpaca Dsl</name>
 
     <dependencies>
         <dependency>
